@@ -1,0 +1,7 @@
+[project]
+name = "readme_propagate"
+version = "0.0.1"
+description = "propagate README.md descriptions through directories"
+
+[project.scripts]
+readme_propagate = "readme_propagate.cli:main"
